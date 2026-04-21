@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - دليل فعاليات الجامعة الافتراضية</title>
+    
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- الهيدر وشريط التنقل -->
+<nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <i class="fas fa-calendar-alt"></i> دليل <span>الفعاليات</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                <li class="nav-item"><a class="nav-link" href="events.html">الفعاليات</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="py-4">
+    <div class="container">
+        <h1 class="text-center mb-4">تواصل معنا</h1>
+        <p class="text-center mb-5">نحن هنا للإجابة عن استفساراتكم واستقبال اقتراحاتكم</p>
+        
+        <div class="row">
+            <!-- نموذج الاتصال -->
+            <div class="col-lg-7 mb-4">
+                <div class="contact-form">
+                    <h3 class="mb-4"><i class="fas fa-envelope"></i> أرسل لنا رسالة</h3>
+                    <div id="formAlert"></div>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label class="form-label">الاسم الكامل *</label>
+                            <input type="text" class="form-control" id="contactName" placeholder="أدخل اسمك">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">البريد الإلكتروني *</label>
+                            <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">الموضوع</label>
+                            <select class="form-select">
+                                <option>استفسار عام</option>
+                                <option>تقديم فعالية جديدة</option>
+                                <option>اقتراح أو شكوى</option>
+                                <option>شراكة وتعاون</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">الرسالة *</label>
+                            <textarea class="form-control" id="contactMessage" rows="5" placeholder="اكتب رسالتك هنا..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit w-100">
+                            <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- معلومات التواصل الجانبية -->
+            <div class="col-lg-5">
+                <div class="contact-info">
+                    <h3 class="mb-4"><i class="fas fa-address-card"></i> معلومات التواصل</h3>
+                    
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h6>العنوان</h6>
+                            <p class="mb-0">الجامعة الافتراضية، المدينة الجامعية، المبنى الرئيسي</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h6>الهاتف</h6>
+                            <p class="mb-0">+966 12 345 6789</p>
+                            <p class="mb-0">+966 12 345 6790</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h6>البريد الإلكتروني</h6>
+                            <p class="mb-0">info@eventguide.com</p>
+                            <p class="mb-0">support@eventguide.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h6>ساعات العمل</h6>
+                            <p class="mb-0">الأحد - الخميس: 9:00 صباحاً - 5:00 مساءً</p>
+                            <p class="mb-0">السبت: 10:00 صباحاً - 2:00 ظهراً</p>
+                        </div>
+                    </div>
+                    
+                    <hr>
+                    
+                    <h5 class="text-center mb-3">تابعنا على وسائل التواصل</h5>
+                    <div class="social-links text-center">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- خريطة الموقع (صورة ثابتة) -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h4><i class="fas fa-map-marked-alt"></i> موقعنا على الخريطة</h4>
+                        <img src="https://picsum.photos/id/15/1200/300" class="img-fluid rounded-3" alt="خريطة الموقع">
+                        <p class="mt-2 text-muted">الجامعة الافتراضية - المدينة الجامعية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- الفوتر -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5><i class="fas fa-calendar-alt"></i> دليل الفعاليات</h5>
+                <p>منصتك الأولى لاكتشاف الفعاليات المميزة في الجامعة الافتراضية والمجتمع المحيط.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>روابط سريعة</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="events.html">جميع الفعاليات</a></li>
+                    <li><a href="about.html">عن الدليل</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>تواصل معنا</h5>
+                <p><i class="fas fa-envelope"></i> info@eventguide.com</p>
+                <p><i class="fas fa-phone"></i> +966 12 345 6789</p>
+                <p><i class="fas fa-map-marker-alt"></i> الجامعة الافتراضية، المدينة الجامعية</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 دليل فعاليات الجامعة الافتراضية. جميع الحقوق محفوظة.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
